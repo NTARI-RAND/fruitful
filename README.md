@@ -37,3 +37,9 @@ npm ci
 npx playwright install chromium
 npm run test:chat
 ```
+
+## Marketplace availability
+
+Failed listing requests show an error and retry action rather than demo inventory.
+See [marketplace loading and recovery](docs/marketplace-loading.md) for behavior,
+verification commands and integration scope.
