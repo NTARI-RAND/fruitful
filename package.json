@@ -12,7 +12,8 @@
     "test:drafts": "node --test tests/listing-draft.test.mjs",
     "federation-status": "node federationStatusCLI.js",
     "federation-status:ci": "BACKEND_URL=$BACKEND_URL node federationStatusCLI.js",
-    "test-connection": "node test-connection.js"
+    "test-connection": "node test-connection.js",
+    "test:marketplace": "node --test tests/marketplace.test.mjs"
   },
   "dependencies": {
     "@radix-ui/react-avatar": "^1.1.11",
